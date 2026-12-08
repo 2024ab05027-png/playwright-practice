@@ -1,0 +1,11 @@
+{
+  "name": "Playwright Practice",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-playwright.playwright"]
+    }
+  },
+  "forwardPorts": [9323],
+  "postCreateCommand": "npm install && npx playwright install --with-deps chromium"
+}
